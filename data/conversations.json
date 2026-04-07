@@ -1,0 +1,282 @@
+[
+  {
+    "id": "conv_01",
+    "title": "Vibes langsung nyambung",
+    "theme": "flirt",
+    "participants": [
+      "male",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "male",
+        "phraseId": 34
+      },
+      {
+        "speaker": "user",
+        "phraseId": 35
+      },
+      {
+        "speaker": "male",
+        "phraseId": 38
+      },
+      {
+        "speaker": "user",
+        "phraseId": 43
+      },
+      {
+        "speaker": "male",
+        "phraseId": 45
+      },
+      {
+        "speaker": "user",
+        "phraseId": 40
+      }
+    ]
+  },
+  {
+    "id": "conv_02",
+    "title": "Gombal tipis lalu red flag",
+    "theme": "creepy",
+    "participants": [
+      "male",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "male",
+        "phraseId": 46
+      },
+      {
+        "speaker": "user",
+        "phraseId": 48
+      },
+      {
+        "speaker": "male",
+        "phraseId": 50
+      },
+      {
+        "speaker": "user",
+        "phraseId": 52
+      },
+      {
+        "speaker": "male",
+        "phraseId": 55
+      },
+      {
+        "speaker": "user",
+        "phraseId": 57
+      }
+    ]
+  },
+  {
+    "id": "conv_03",
+    "title": "Girl talk après coup",
+    "theme": "gossip",
+    "participants": [
+      "female",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "female",
+        "phraseId": 59
+      },
+      {
+        "speaker": "user",
+        "phraseId": 62
+      },
+      {
+        "speaker": "female",
+        "phraseId": 64
+      },
+      {
+        "speaker": "user",
+        "phraseId": 67
+      },
+      {
+        "speaker": "female",
+        "phraseId": 68
+      },
+      {
+        "speaker": "user",
+        "phraseId": 66
+      }
+    ]
+  },
+  {
+    "id": "conv_04",
+    "title": "Capek tapi envie de sortir",
+    "theme": "daily",
+    "participants": [
+      "female",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "female",
+        "phraseId": 13
+      },
+      {
+        "speaker": "user",
+        "phraseId": 15
+      },
+      {
+        "speaker": "female",
+        "phraseId": 18
+      },
+      {
+        "speaker": "user",
+        "phraseId": 20
+      },
+      {
+        "speaker": "female",
+        "phraseId": 21
+      },
+      {
+        "speaker": "user",
+        "phraseId": 22
+      }
+    ]
+  },
+  {
+    "id": "conv_05",
+    "title": "Need calm",
+    "theme": "emotion",
+    "participants": [
+      "male",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "male",
+        "phraseId": 23
+      },
+      {
+        "speaker": "user",
+        "phraseId": 25
+      },
+      {
+        "speaker": "male",
+        "phraseId": 26
+      },
+      {
+        "speaker": "user",
+        "phraseId": 29
+      },
+      {
+        "speaker": "male",
+        "phraseId": 31
+      },
+      {
+        "speaker": "user",
+        "phraseId": 33
+      }
+    ]
+  },
+  {
+    "id": "conv_06",
+    "title": "Bahasa réel vs livre",
+    "theme": "social",
+    "participants": [
+      "female",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "female",
+        "phraseId": 1
+      },
+      {
+        "speaker": "user",
+        "phraseId": 4
+      },
+      {
+        "speaker": "female",
+        "phraseId": 5
+      },
+      {
+        "speaker": "user",
+        "phraseId": 10
+      },
+      {
+        "speaker": "female",
+        "phraseId": 11
+      },
+      {
+        "speaker": "user",
+        "phraseId": 12
+      }
+    ]
+  },
+  {
+    "id": "conv_07",
+    "title": "Consent & boundaries",
+    "theme": "gossip",
+    "participants": [
+      "female",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "female",
+        "phraseId": 51
+      },
+      {
+        "speaker": "user",
+        "phraseId": 53
+      },
+      {
+        "speaker": "female",
+        "phraseId": 54
+      },
+      {
+        "speaker": "user",
+        "phraseId": 66
+      },
+      {
+        "speaker": "female",
+        "phraseId": 67
+      },
+      {
+        "speaker": "user",
+        "phraseId": 68
+      }
+    ]
+  },
+  {
+    "id": "conv_08",
+    "title": "Chemistry maybe",
+    "theme": "flirt",
+    "participants": [
+      "female",
+      "user"
+    ],
+    "items": [
+      {
+        "speaker": "female",
+        "phraseId": 36
+      },
+      {
+        "speaker": "user",
+        "phraseId": 37
+      },
+      {
+        "speaker": "female",
+        "phraseId": 41
+      },
+      {
+        "speaker": "user",
+        "phraseId": 42
+      },
+      {
+        "speaker": "female",
+        "phraseId": 44
+      },
+      {
+        "speaker": "user",
+        "phraseId": 45
+      }
+    ]
+  }
+]

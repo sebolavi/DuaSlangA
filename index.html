@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DuoSlangO</title>
+  <meta name="theme-color" content="#0c1726" />
+  <meta name="description" content="DuoSlangO — Indonesian slang listening app" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <section id="language-screen" class="screen active"></section>
+
+    <section id="main-app" class="screen">
+      <header class="top-header">
+        <button id="home-btn" class="ghost-btn">⌂</button>
+        <div class="brand-block">
+          <div class="brand-title">DuoSlangO</div>
+          <div id="brand-subtitle" class="brand-subtitle"></div>
+        </div>
+        <button id="settings-btn" class="ghost-btn">⚙</button>
+      </header>
+
+      <main id="view"></main>
+
+      <nav class="bottom-nav">
+        <button data-nav="home" class="nav-btn active">⌂</button>
+        <button data-nav="phrases" class="nav-btn">🎧</button>
+        <button data-nav="conversations" class="nav-btn">💬</button>
+        <button data-nav="vocabulary" class="nav-btn">🧠</button>
+      </nav>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

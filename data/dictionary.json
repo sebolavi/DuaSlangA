@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "indo": "aku",
+    "fr": "moi",
+    "category": "people",
+    "audioPriority": true
+  },
+  {
+    "id": 2,
+    "indo": "gue",
+    "fr": "moi",
+    "category": "people",
+    "audioPriority": true
+  },
+  {
+    "id": 3,
+    "indo": "saya",
+    "fr": "moi (neutre)",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 4,
+    "indo": "kamu",
+    "fr": "toi",
+    "category": "people",
+    "audioPriority": true
+  },
+  {
+    "id": 5,
+    "indo": "lo",
+    "fr": "toi",
+    "category": "people",
+    "audioPriority": true
+  },
+  {
+    "id": 6,
+    "indo": "lu",
+    "fr": "toi",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 7,
+    "indo": "dia",
+    "fr": "il / elle",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 8,
+    "indo": "mereka",
+    "fr": "eux",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 9,
+    "indo": "kita",
+    "fr": "nous (avec toi)",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 10,
+    "indo": "kami",
+    "fr": "nous (sans toi)",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 11,
+    "indo": "orang",
+    "fr": "personne / gens",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 12,
+    "indo": "temen",
+    "fr": "ami",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 13,
+    "indo": "teman",
+    "fr": "ami",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 14,
+    "indo": "cowok",
+    "fr": "mec",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 15,
+    "indo": "cewek",
+    "fr": "fille",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 16,
+    "indo": "pacar",
+    "fr": "petit ami / petite amie",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 17,
+    "indo": "gebetan",
+    "fr": "crush",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 18,
+    "indo": "mantan",
+    "fr": "ex",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 19,
+    "indo": "keluarga",
+    "fr": "famille",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 20,
+    "indo": "anak",
+    "fr": "enfant",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 21,
+    "indo": "suami",
+    "fr": "mari",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 22,
+    "indo": "istri",
+    "fr": "femme",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 23,
+    "indo": "kakak",
+    "fr": "aîné / grand frère / grande sœur",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 24,
+    "indo": "adik",
+    "fr": "cadet / petit frère / petite sœur",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 25,
+    "indo": "orang lokal",
+    "fr": "local",
+    "category": "people",
+    "audioPriority": false
+  },
+  {
+    "id": 26,
+    "indo": "sekarang",
+    "fr": "maintenant",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 27,
+    "indo": "nanti",
+    "fr": "plus tard",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 28,
+    "indo": "ntar",
+    "fr": "plus tard",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 29,
+    "indo": "bentar",
+    "fr": "une seconde",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 30,
+    "indo": "sebentar",
+    "fr": "un moment",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 31,
+    "indo": "tadi",
+    "fr": "tout à l’heure",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 32,
+    "indo": "barusan",
+    "fr": "à l’instant",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 33,
+    "indo": "kemarin",
+    "fr": "hier",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 34,
+    "indo": "besok",
+    "fr": "demain",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 35,
+    "indo": "lusa",
+    "fr": "après-demain",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 36,
+    "indo": "pagi",
+    "fr": "matin",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 37,
+    "indo": "siang",
+    "fr": "journée / midi",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 38,
+    "indo": "sore",
+    "fr": "fin d’après-midi",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 39,
+    "indo": "malem",
+    "fr": "soir",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 40,
+    "indo": "malam",
+    "fr": "nuit",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 41,
+    "indo": "hari ini",
+    "fr": "aujourd’hui",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 42,
+    "indo": "minggu ini",
+    "fr": "cette semaine",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 43,
+    "indo": "sering",
+    "fr": "souvent",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 44,
+    "indo": "jarang",
+    "fr": "rarement",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 45,
+    "indo": "kadang",
+    "fr": "parfois",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 46,
+    "indo": "kadang-kadang",
+    "fr": "parfois",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 47,
+    "indo": "selalu",
+    "fr": "toujours",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 48,
+    "indo": "belum",
+    "fr": "pas encore",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 49,
+    "indo": "udah",
+    "fr": "déjà",
+    "category": "time",
+    "audioPriority": true
+  },
+  {
+    "id": 50,
+    "indo": "baru",
+    "fr": "nouveau / juste",
+    "category": "time",
+    "audioPriority": false
+  },
+  {
+    "id": 51,
+    "indo": "aja",
+    "fr": "juste / seulement",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 52,
+    "indo": "doang",
+    "fr": "juste / seulement",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 53,
+    "indo": "dong",
+    "fr": "allez / insistance",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 54,
+    "indo": "deh",
+    "fr": "particule douce",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 55,
+    "indo": "sih",
+    "fr": "nuance / insistance",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 56,
+    "indo": "kok",
+    "fr": "mais / pourtant",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 57,
+    "indo": "kan",
+    "fr": "tu sais bien / n’est-ce pas",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 58,
+    "indo": "ya",
+    "fr": "oui / d’accord",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 59,
+    "indo": "lah",
+    "fr": "particule",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 60,
+    "indo": "nih",
+    "fr": "voilà / ceci",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 61,
+    "indo": "tuh",
+    "fr": "ça / celui-là",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 62,
+    "indo": "gini",
+    "fr": "comme ça",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 63,
+    "indo": "gitu",
+    "fr": "comme ça",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 64,
+    "indo": "kayak",
+    "fr": "comme",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 65,
+    "indo": "malah",
+    "fr": "au contraire / finalement",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 66,
+    "indo": "cuma",
+    "fr": "seulement / mais",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 67,
+    "indo": "biar",
+    "fr": "pour que / laisser",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 68,
+    "indo": "terus",
+    "fr": "puis / continuer",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 69,
+    "indo": "juga",
+    "fr": "aussi",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 70,
+    "indo": "banget",
+    "fr": "très",
+    "category": "particles",
+    "audioPriority": true
+  },
+  {
+    "id": 71,
+    "indo": "terlalu",
+    "fr": "trop",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 72,
+    "indo": "agak",
+    "fr": "un peu",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 73,
+    "indo": "pasti",
+    "fr": "forcément",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 74,
+    "indo": "mungkin",
+    "fr": "peut-être",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 75,
+    "indo": "emang",
+    "fr": "vraiment / en fait",
+    "category": "particles",
+    "audioPriority": false
+  },
+  {
+    "id": 76,
+    "indo": "mau",
+    "fr": "vouloir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 77,
+    "indo": "pengen",
+    "fr": "avoir envie",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 78,
+    "indo": "bisa",
+    "fr": "pouvoir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 79,
+    "indo": "harus",
+    "fr": "devoir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 80,
+    "indo": "boleh",
+    "fr": "avoir le droit / pouvoir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 81,
+    "indo": "coba",
+    "fr": "essayer",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 82,
+    "indo": "bilang",
+    "fr": "dire",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 83,
+    "indo": "ngomong",
+    "fr": "parler",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 84,
+    "indo": "ngobrol",
+    "fr": "discuter",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 85,
+    "indo": "denger",
+    "fr": "entendre",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 86,
+    "indo": "liat",
+    "fr": "voir",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 87,
+    "indo": "ngerti",
+    "fr": "comprendre",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 88,
+    "indo": "paham",
+    "fr": "comprendre",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 89,
+    "indo": "tau",
+    "fr": "savoir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 90,
+    "indo": "nanya",
+    "fr": "demander",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 91,
+    "indo": "jawab",
+    "fr": "répondre",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 92,
+    "indo": "dateng",
+    "fr": "venir",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 93,
+    "indo": "pergi",
+    "fr": "partir",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 94,
+    "indo": "pulang",
+    "fr": "rentrer",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 95,
+    "indo": "nyampe",
+    "fr": "arriver",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 96,
+    "indo": "tunggu",
+    "fr": "attendre",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 97,
+    "indo": "cari",
+    "fr": "chercher",
+    "category": "verbs",
+    "audioPriority": true
+  },
+  {
+    "id": 98,
+    "indo": "ketemu",
+    "fr": "rencontrer / trouver",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 99,
+    "indo": "pilih",
+    "fr": "choisir",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 100,
+    "indo": "tinggal",
+    "fr": "habiter / rester",
+    "category": "verbs",
+    "audioPriority": false
+  },
+  {
+    "id": 101,
+    "indo": "suka",
+    "fr": "aimer",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 102,
+    "indo": "naksir",
+    "fr": "avoir un crush",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 103,
+    "indo": "deket",
+    "fr": "proche / se rapprocher",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 104,
+    "indo": "deketin",
+    "fr": "draguer / approcher",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 105,
+    "indo": "flirting",
+    "fr": "flirter",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 106,
+    "indo": "gombal",
+    "fr": "draguer lourdement",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 107,
+    "indo": "modus",
+    "fr": "arrière-pensée / manipuler pour draguer",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 108,
+    "indo": "maksa",
+    "fr": "forcer",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 109,
+    "indo": "ganggu",
+    "fr": "déranger",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 110,
+    "indo": "nemenin",
+    "fr": "accompagner",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 111,
+    "indo": "ngajak",
+    "fr": "inviter",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 112,
+    "indo": "nolak",
+    "fr": "refuser",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 113,
+    "indo": "setuju",
+    "fr": "être d’accord",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 114,
+    "indo": "percaya",
+    "fr": "croire / faire confiance",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 115,
+    "indo": "curiga",
+    "fr": "suspecter",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 116,
+    "indo": "bohong",
+    "fr": "mentir",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 117,
+    "indo": "jaga",
+    "fr": "protéger / veiller",
+    "category": "relations",
+    "audioPriority": true
+  },
+  {
+    "id": 118,
+    "indo": "sentuh",
+    "fr": "toucher",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 119,
+    "indo": "nempel",
+    "fr": "coller / être trop près",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 120,
+    "indo": "ngilang",
+    "fr": "disparaître",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 121,
+    "indo": "ngarep",
+    "fr": "espérer trop",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 122,
+    "indo": "bales",
+    "fr": "répondre (message)",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 123,
+    "indo": "chat",
+    "fr": "message / chat",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 124,
+    "indo": "ngode",
+    "fr": "faire passer un message subtil",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 125,
+    "indo": "becanda",
+    "fr": "plaisanter",
+    "category": "relations",
+    "audioPriority": false
+  },
+  {
+    "id": 126,
+    "indo": "capek",
+    "fr": "fatigué",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 127,
+    "indo": "bete",
+    "fr": "saoulé",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 128,
+    "indo": "kesel",
+    "fr": "énervé",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 129,
+    "indo": "marah",
+    "fr": "en colère",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 130,
+    "indo": "seneng",
+    "fr": "content",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 131,
+    "indo": "sedih",
+    "fr": "triste",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 132,
+    "indo": "takut",
+    "fr": "avoir peur",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 133,
+    "indo": "malu",
+    "fr": "gêné",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 134,
+    "indo": "bingung",
+    "fr": "perdu / confus",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 135,
+    "indo": "gugup",
+    "fr": "nerveux",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 136,
+    "indo": "nyaman",
+    "fr": "à l’aise",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 137,
+    "indo": "aman",
+    "fr": "en sécurité",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 138,
+    "indo": "aneh",
+    "fr": "bizarre",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 139,
+    "indo": "lucu",
+    "fr": "drôle / mignon",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 140,
+    "indo": "asik",
+    "fr": "cool / fun",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 141,
+    "indo": "norak",
+    "fr": "ringard",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 142,
+    "indo": "lebay",
+    "fr": "excessif",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 143,
+    "indo": "jutek",
+    "fr": "froid / sec",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 144,
+    "indo": "creepy",
+    "fr": "creepy",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 145,
+    "indo": "ilfeel",
+    "fr": "être dégoûté / perdre l’intérêt",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 146,
+    "indo": "baper",
+    "fr": "prendre trop à cœur",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 147,
+    "indo": "PD",
+    "fr": "trop sûr de soi",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 148,
+    "indo": "santai",
+    "fr": "détendu",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 149,
+    "indo": "ribet",
+    "fr": "compliqué / prise de tête",
+    "category": "emotions",
+    "audioPriority": true
+  },
+  {
+    "id": 150,
+    "indo": "sumpek",
+    "fr": "oppressant / étouffant",
+    "category": "emotions",
+    "audioPriority": false
+  },
+  {
+    "id": 151,
+    "indo": "rumah",
+    "fr": "maison",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 152,
+    "indo": "kos",
+    "fr": "chambre / logement",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 153,
+    "indo": "vila",
+    "fr": "villa",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 154,
+    "indo": "jalan",
+    "fr": "route / rue / marcher",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 155,
+    "indo": "pantai",
+    "fr": "plage",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 156,
+    "indo": "kafe",
+    "fr": "café",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 157,
+    "indo": "warung",
+    "fr": "petit resto",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 158,
+    "indo": "tempat",
+    "fr": "endroit",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 159,
+    "indo": "sini",
+    "fr": "ici",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 160,
+    "indo": "sana",
+    "fr": "là-bas",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 161,
+    "indo": "deket",
+    "fr": "proche",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 162,
+    "indo": "jauh",
+    "fr": "loin",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 163,
+    "indo": "motor",
+    "fr": "scooter",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 164,
+    "indo": "mobil",
+    "fr": "voiture",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 165,
+    "indo": "helm",
+    "fr": "casque",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 166,
+    "indo": "macet",
+    "fr": "embouteillage",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 167,
+    "indo": "gang",
+    "fr": "petite rue",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 168,
+    "indo": "parkir",
+    "fr": "parking",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 169,
+    "indo": "hujan",
+    "fr": "pluie",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 170,
+    "indo": "panas",
+    "fr": "chaud",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 171,
+    "indo": "rame",
+    "fr": "animé / bondé",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 172,
+    "indo": "sepi",
+    "fr": "calme / vide",
+    "category": "bali_daily",
+    "audioPriority": true
+  },
+  {
+    "id": 173,
+    "indo": "buka",
+    "fr": "ouvert",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 174,
+    "indo": "tutup",
+    "fr": "fermé",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 175,
+    "indo": "nyasar",
+    "fr": "se perdre",
+    "category": "bali_daily",
+    "audioPriority": false
+  },
+  {
+    "id": 176,
+    "indo": "makan",
+    "fr": "manger",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 177,
+    "indo": "minum",
+    "fr": "boire",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 178,
+    "indo": "lapar",
+    "fr": "avoir faim",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 179,
+    "indo": "haus",
+    "fr": "avoir soif",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 180,
+    "indo": "pesen",
+    "fr": "commander",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 181,
+    "indo": "bayar",
+    "fr": "payer",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 182,
+    "indo": "bill",
+    "fr": "addition",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 183,
+    "indo": "enak",
+    "fr": "bon / agréable",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 184,
+    "indo": "murah",
+    "fr": "pas cher",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 185,
+    "indo": "mahal",
+    "fr": "cher",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 186,
+    "indo": "kopi",
+    "fr": "café",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 187,
+    "indo": "teh",
+    "fr": "thé",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 188,
+    "indo": "nasi",
+    "fr": "riz",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 189,
+    "indo": "ayam",
+    "fr": "poulet",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 190,
+    "indo": "sambal",
+    "fr": "sauce pimentée",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 191,
+    "indo": "pedes",
+    "fr": "épicé",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 192,
+    "indo": "manis",
+    "fr": "sucré / mignon",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 193,
+    "indo": "asin",
+    "fr": "salé",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 194,
+    "indo": "kenyang",
+    "fr": "rassasié",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 195,
+    "indo": "mabok",
+    "fr": "ivre",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 196,
+    "indo": "nongkrong",
+    "fr": "traîner / chiller",
+    "category": "food_out",
+    "audioPriority": true
+  },
+  {
+    "id": 197,
+    "indo": "hangout",
+    "fr": "sortir ensemble",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 198,
+    "indo": "reservasi",
+    "fr": "réservation",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 199,
+    "indo": "penuh",
+    "fr": "complet",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 200,
+    "indo": "bungkus",
+    "fr": "à emporter",
+    "category": "food_out",
+    "audioPriority": false
+  },
+  {
+    "id": 201,
+    "indo": "seksi",
+    "fr": "sexy",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 202,
+    "indo": "ganteng",
+    "fr": "beau mec",
+    "category": "boundaries",
+    "audioPriority": true
+  },
+  {
+    "id": 203,
+    "indo": "cantik",
+    "fr": "belle",
+    "category": "boundaries",
+    "audioPriority": true
+  },
+  {
+    "id": 204,
+    "indo": "menarik",
+    "fr": "attirant",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 205,
+    "indo": "chemistry",
+    "fr": "alchimie",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 206,
+    "indo": "cium",
+    "fr": "embrasser",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 207,
+    "indo": "peluk",
+    "fr": "enlacer",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 208,
+    "indo": "sentuhan",
+    "fr": "contact",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 209,
+    "indo": "intim",
+    "fr": "intime",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 210,
+    "indo": "sex",
+    "fr": "sexe",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 211,
+    "indo": "hubungan",
+    "fr": "relation",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 212,
+    "indo": "main-main",
+    "fr": "pas sérieux / jouer",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 213,
+    "indo": "serius",
+    "fr": "sérieux",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 214,
+    "indo": "consent",
+    "fr": "consentement",
+    "category": "boundaries",
+    "audioPriority": true
+  },
+  {
+    "id": 215,
+    "indo": "batas",
+    "fr": "limite",
+    "category": "boundaries",
+    "audioPriority": true
+  },
+  {
+    "id": 216,
+    "indo": "nyaman nggak",
+    "fr": "tu es à l’aise ou pas",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 217,
+    "indo": "nggak nyaman",
+    "fr": "pas à l’aise",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 218,
+    "indo": "aman nggak",
+    "fr": "c’est safe ou pas",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 219,
+    "indo": "paksa",
+    "fr": "forcer",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 220,
+    "indo": "stop",
+    "fr": "stop",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 221,
+    "indo": "jangan",
+    "fr": "ne fais pas / arrête",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 222,
+    "indo": "cukup",
+    "fr": "ça suffit",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 223,
+    "indo": "pelan-pelan",
+    "fr": "doucement",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 224,
+    "indo": "jaga diri",
+    "fr": "prends soin de toi",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 225,
+    "indo": "WA",
+    "fr": "WhatsApp",
+    "category": "boundaries",
+    "audioPriority": false
+  },
+  {
+    "id": 226,
+    "indo": "telpon",
+    "fr": "appeler",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 227,
+    "indo": "voice note",
+    "fr": "note vocale",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 228,
+    "indo": "kirim",
+    "fr": "envoyer",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 229,
+    "indo": "reply",
+    "fr": "répondre",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 230,
+    "indo": "seen",
+    "fr": "vu",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 231,
+    "indo": "ghosting",
+    "fr": "ghoster",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 232,
+    "indo": "typing",
+    "fr": "en train d’écrire",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 233,
+    "indo": "online",
+    "fr": "en ligne",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 234,
+    "indo": "offline",
+    "fr": "hors ligne",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 235,
+    "indo": "sibuk",
+    "fr": "occupé",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 236,
+    "indo": "sempet",
+    "fr": "avoir le temps",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 237,
+    "indo": "buru-buru",
+    "fr": "pressé",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 238,
+    "indo": "slow reply",
+    "fr": "répondre lentement",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 239,
+    "indo": "chat dulu",
+    "fr": "écrire d’abord",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 240,
+    "indo": "kabarin",
+    "fr": "tiens-moi au courant",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 241,
+    "indo": "shareloc",
+    "fr": "partage ta localisation",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 242,
+    "indo": "foto",
+    "fr": "photo",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 243,
+    "indo": "video call",
+    "fr": "appel vidéo",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 244,
+    "indo": "update",
+    "fr": "mise à jour",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 245,
+    "indo": "story",
+    "fr": "story",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 246,
+    "indo": "follow",
+    "fr": "suivre",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 247,
+    "indo": "unfollow",
+    "fr": "ne plus suivre",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 248,
+    "indo": "block",
+    "fr": "bloquer",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 249,
+    "indo": "save contact",
+    "fr": "enregistrer le contact",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 250,
+    "indo": "iya",
+    "fr": "oui",
+    "category": "chat_digital",
+    "audioPriority": false
+  },
+  {
+    "id": 251,
+    "indo": "iya ya",
+    "fr": "ah oui",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 252,
+    "indo": "oh gitu",
+    "fr": "ah d’accord",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 253,
+    "indo": "masa sih",
+    "fr": "sérieux ?",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 254,
+    "indo": "ya ampun",
+    "fr": "oh là là",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 255,
+    "indo": "astaga",
+    "fr": "oh mon dieu",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 256,
+    "indo": "sumpah",
+    "fr": "juré / sérieux",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 257,
+    "indo": "serius lo",
+    "fr": "sérieux toi ?",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 258,
+    "indo": "parah",
+    "fr": "abusé",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 259,
+    "indo": "gila",
+    "fr": "dingue",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 260,
+    "indo": "kacau",
+    "fr": "chaotique",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 261,
+    "indo": "aduh",
+    "fr": "oh là / aïe",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 262,
+    "indo": "duh",
+    "fr": "oh non",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 263,
+    "indo": "ih",
+    "fr": "beurk / surprise",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 264,
+    "indo": "eh",
+    "fr": "hé",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 265,
+    "indo": "wah",
+    "fr": "waouh",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 266,
+    "indo": "yah",
+    "fr": "dommage",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 267,
+    "indo": "makasih",
+    "fr": "merci",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 268,
+    "indo": "terima kasih",
+    "fr": "merci",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 269,
+    "indo": "sama-sama",
+    "fr": "de rien",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 270,
+    "indo": "maaf",
+    "fr": "désolé",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 271,
+    "indo": "gapapa",
+    "fr": "pas grave",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 272,
+    "indo": "boleh juga",
+    "fr": "pas mal",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 273,
+    "indo": "bener sih",
+    "fr": "c’est vrai en fait",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 274,
+    "indo": "ngerti kan",
+    "fr": "tu vois ce que je veux dire",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 275,
+    "indo": "ga",
+    "fr": "non / pas",
+    "category": "reactions",
+    "audioPriority": false
+  },
+  {
+    "id": 276,
+    "indo": "nggak",
+    "fr": "non / pas",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 277,
+    "indo": "kaga",
+    "fr": "non (argot dur)",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 278,
+    "indo": "belom",
+    "fr": "pas encore",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 279,
+    "indo": "doyan",
+    "fr": "aimer / kiffer",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 280,
+    "indo": "males",
+    "fr": "avoir la flemme",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 281,
+    "indo": "malesin",
+    "fr": "relou",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 282,
+    "indo": "bawel",
+    "fr": "bavard",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 283,
+    "indo": "sok",
+    "fr": "faire genre",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 284,
+    "indo": "sok akrab",
+    "fr": "trop familier trop vite",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 285,
+    "indo": "jaim",
+    "fr": "se donner un genre",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 286,
+    "indo": "caper",
+    "fr": "chercher l’attention",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 287,
+    "indo": "mager",
+    "fr": "trop la flemme pour bouger",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 288,
+    "indo": "ngaret",
+    "fr": "être en retard",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 289,
+    "indo": "nyantai",
+    "fr": "chiller",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 290,
+    "indo": "nyebelin",
+    "fr": "agaçant",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 291,
+    "indo": "nempel terus",
+    "fr": "ne pas lâcher",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 292,
+    "indo": "ngeluh",
+    "fr": "se plaindre",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 293,
+    "indo": "bacot",
+    "fr": "grande gueule / parler trop",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 294,
+    "indo": "cuek",
+    "fr": "détaché / froid",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 295,
+    "indo": "receh",
+    "fr": "bête mais drôle / cheap",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 296,
+    "indo": "random",
+    "fr": "random",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 297,
+    "indo": "vibes",
+    "fr": "vibes / ambiance",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 298,
+    "indo": "arak",
+    "fr": "alcool local à Bali",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 299,
+    "indo": "tukang",
+    "fr": "ouvrier / artisan",
+    "category": "slang",
+    "audioPriority": false
+  },
+  {
+    "id": 300,
+    "indo": "ogoh-ogoh",
+    "fr": "effigie géante de parade avant Nyepi",
+    "category": "slang",
+    "audioPriority": false
+  }
+]

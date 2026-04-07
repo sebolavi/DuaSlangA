@@ -1,0 +1,692 @@
+[
+  {
+    "id": 1,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Jujur ya, gue masih suka bingung kalau orang ngomongnya kecepetan gini.",
+    "translations": {
+      "fr": "Honnêtement, je suis encore parfois perdu quand les gens parlent aussi vite."
+    },
+    "audioKey": "001"
+  },
+  {
+    "id": 2,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Tadi dia ngomong apaan sih? Gue nangkep setengah doang.",
+    "translations": {
+      "fr": "Il disait quoi déjà tout à l’heure ? J’en ai compris à peine la moitié."
+    },
+    "audioKey": "002"
+  },
+  {
+    "id": 3,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Lo bisa ngomong lebih pelan dikit ga? Gue ngerti, cuma kadang ketelen.",
+    "translations": {
+      "fr": "Tu peux parler un tout petit peu moins vite ? Je comprends, mais parfois ça file trop vite."
+    },
+    "audioKey": "003"
+  },
+  {
+    "id": 4,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Kalau ngomong santai kayak gini gue lebih gampang nangkep maksudnya.",
+    "translations": {
+      "fr": "Quand on parle tranquillement comme ça, je comprends beaucoup plus facilement l’idée."
+    },
+    "audioKey": "004"
+  },
+  {
+    "id": 5,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Kadang orang sini ngomong cepet banget, terus banyak singkatannya lagi.",
+    "translations": {
+      "fr": "Parfois ici les gens parlent super vite, et en plus il y a plein d’abréviations."
+    },
+    "audioKey": "005"
+  },
+  {
+    "id": 6,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Gue udah lumayan ngerti, cuma pas mereka mulai becanda gue suka ilang.",
+    "translations": {
+      "fr": "Je comprends déjà pas mal, mais dès qu’ils commencent à plaisanter je décroche."
+    },
+    "audioKey": "006"
+  },
+  {
+    "id": 7,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Lo tadi bilang ntar atau bentar? Gue kira beda konteks soalnya.",
+    "translations": {
+      "fr": "Tu as dit “ntar” ou “bentar” ? Pour moi ce n’était pas du tout le même contexte."
+    },
+    "audioKey": "007"
+  },
+  {
+    "id": 8,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Kalau lagi nongkrong gini biasanya orang ngomong formal apa santai aja?",
+    "translations": {
+      "fr": "Quand on traîne comme ça, les gens parlent plutôt formellement ou juste normal ?"
+    },
+    "audioKey": "008"
+  },
+  {
+    "id": 9,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Dia tuh ngomongnya enak didenger, santai tapi tetep jelas.",
+    "translations": {
+      "fr": "Sa façon de parler est agréable à écouter, détendue mais quand même claire."
+    },
+    "audioKey": "009"
+  },
+  {
+    "id": 10,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Gue ngerasa bahasa buku sama bahasa orang sehari-hari beda jauh ya.",
+    "translations": {
+      "fr": "J’ai l’impression qu’il y a un vrai écart entre la langue des livres et celle du quotidien."
+    },
+    "audioKey": "010"
+  },
+  {
+    "id": 11,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Yang bikin susah tuh bukan katanya, tapi cara ngomongnya.",
+    "translations": {
+      "fr": "Ce qui complique, ce n’est pas le mot lui-même, c’est la façon de le dire."
+    },
+    "audioKey": "011"
+  },
+  {
+    "id": 12,
+    "theme": "social",
+    "level": "advanced",
+    "indo": "Kadang satu kalimat pendek aja bisa banyak banget maksudnya.",
+    "translations": {
+      "fr": "Parfois une seule petite phrase peut vouloir dire énormément de choses."
+    },
+    "audioKey": "012"
+  },
+  {
+    "id": 13,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Nanti malem lo ada rencana apa, atau lagi pengen santai aja?",
+    "translations": {
+      "fr": "Tu as quelque chose de prévu ce soir, ou tu as juste envie de rester tranquille ?"
+    },
+    "audioKey": "013"
+  },
+  {
+    "id": 14,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Kalau hari ini lo lagi males rame-rame, kita cari tempat yang chill aja.",
+    "translations": {
+      "fr": "Si aujourd’hui tu n’as pas envie de foule, on peut juste trouver un endroit tranquille."
+    },
+    "audioKey": "014"
+  },
+  {
+    "id": 15,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Gue sebenernya pengen keluar, tapi yang nggak ribet dan nggak jauh.",
+    "translations": {
+      "fr": "J’ai envie de sortir, mais sans prise de tête et pas trop loin."
+    },
+    "audioKey": "015"
+  },
+  {
+    "id": 16,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Kalau macet parah gini, mending nongkrong yang deket-deket aja deh.",
+    "translations": {
+      "fr": "Avec des embouteillages pareils, autant rester dans un coin pas loin."
+    },
+    "audioKey": "016"
+  },
+  {
+    "id": 17,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Tempat itu vibes-nya enak sih, cuma kadang terlalu rame buat gue.",
+    "translations": {
+      "fr": "L’ambiance de cet endroit est cool, mais parfois c’est trop bondé pour moi."
+    },
+    "audioKey": "017"
+  },
+  {
+    "id": 18,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Kalau lo lagi capek, mending jangan maksa ikut semua plan.",
+    "translations": {
+      "fr": "Si tu es fatigué, ne te force pas à suivre tous les plans."
+    },
+    "audioKey": "018"
+  },
+  {
+    "id": 19,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Gue lagi pengen ngobrol santai doang, nggak usah yang terlalu heboh.",
+    "translations": {
+      "fr": "J’ai juste envie de discuter calmement, pas d’un truc trop agité."
+    },
+    "audioKey": "019"
+  },
+  {
+    "id": 20,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Nanti kalau udah sampe sana, kita liat situasinya dulu aja.",
+    "translations": {
+      "fr": "Une fois arrivés là-bas, on regardera simplement comment ça se présente."
+    },
+    "audioKey": "020"
+  },
+  {
+    "id": 21,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Kalau ternyata nggak enak, tinggal pindah tempat, santai aja.",
+    "translations": {
+      "fr": "Si finalement ce n’est pas bien, on changera juste d’endroit, tranquille."
+    },
+    "audioKey": "021"
+  },
+  {
+    "id": 22,
+    "theme": "daily",
+    "level": "advanced",
+    "indo": "Lo lebih suka tempat yang rame tapi hidup, atau yang sepi tapi nyaman?",
+    "translations": {
+      "fr": "Tu préfères les endroits animés et vivants, ou calmes mais confortables ?"
+    },
+    "audioKey": "022"
+  },
+  {
+    "id": 23,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Gue lagi agak bete, jadi kalau gue diem bukan berarti marah ya.",
+    "translations": {
+      "fr": "Je suis un peu saoulé, donc si je suis silencieux ça ne veut pas dire que je suis en colère."
+    },
+    "audioKey": "023"
+  },
+  {
+    "id": 24,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Jujur gue capek banget hari ini, otak gue kayak udah penuh.",
+    "translations": {
+      "fr": "Honnêtement je suis éclaté aujourd’hui, j’ai l’impression d’avoir le cerveau saturé."
+    },
+    "audioKey": "024"
+  },
+  {
+    "id": 25,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Kadang gue butuh waktu sendiri dulu sebelum bisa ngobrol normal lagi.",
+    "translations": {
+      "fr": "Parfois j’ai besoin d’un moment seul avant de pouvoir reparler normalement."
+    },
+    "audioKey": "025"
+  },
+  {
+    "id": 26,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Gue nggak kenapa-kenapa kok, cuma lagi pengen sepi aja bentar.",
+    "translations": {
+      "fr": "Je n’ai rien de spécial, j’ai juste envie d’être au calme un moment."
+    },
+    "audioKey": "026"
+  },
+  {
+    "id": 27,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Kalau udah kebanyakan orang, energi gue cepet habis.",
+    "translations": {
+      "fr": "Quand il y a trop de monde, mon énergie s’épuise vite."
+    },
+    "audioKey": "027"
+  },
+  {
+    "id": 28,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Hari ini mood gue naik turun banget, nggak jelas kenapa.",
+    "translations": {
+      "fr": "Aujourd’hui mon humeur fait le yoyo sans raison claire."
+    },
+    "audioKey": "028"
+  },
+  {
+    "id": 29,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Kalau lagi overthinking, hal kecil aja bisa kerasa gede banget.",
+    "translations": {
+      "fr": "Quand je cogite trop, le moindre petit truc peut paraître énorme."
+    },
+    "audioKey": "029"
+  },
+  {
+    "id": 30,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Gue tuh gampang kebawa suasana, jadi vibe orang ngaruh banget.",
+    "translations": {
+      "fr": "Je suis facilement influencé par l’ambiance, donc l’énergie des gens m’affecte beaucoup."
+    },
+    "audioKey": "030"
+  },
+  {
+    "id": 31,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Tapi kalau vibes-nya aneh, gue langsung pengen cabut.",
+    "translations": {
+      "fr": "Mais si l’ambiance est bizarre, j’ai tout de suite envie de partir."
+    },
+    "audioKey": "031"
+  },
+  {
+    "id": 32,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Gue lebih suka orang yang jelas, santai, dan nggak banyak drama.",
+    "translations": {
+      "fr": "Je préfère les gens clairs, détendus et sans drame inutile."
+    },
+    "audioKey": "032"
+  },
+  {
+    "id": 33,
+    "theme": "emotion",
+    "level": "advanced",
+    "indo": "Kalau gue udah nyaman, gue bisa jauh lebih bawel dari yang lo kira.",
+    "translations": {
+      "fr": "Quand je me sens à l’aise, je peux devenir beaucoup plus bavard que tu ne l’imagines."
+    },
+    "audioKey": "033"
+  },
+  {
+    "id": 34,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Jujur aja, gue seneng ngobrol sama lo soalnya nyambung.",
+    "translations": {
+      "fr": "Honnêtement, j’aime bien parler avec toi parce que le courant passe bien."
+    },
+    "audioKey": "034"
+  },
+  {
+    "id": 35,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Gue nggak tau ya, tapi dari tadi ngobrol sama lo tuh enak aja.",
+    "translations": {
+      "fr": "Je ne sais pas, mais depuis tout à l’heure parler avec toi est vraiment agréable."
+    },
+    "audioKey": "035"
+  },
+  {
+    "id": 36,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Lo tuh tipe orang yang bikin orang lain nyaman tanpa maksa.",
+    "translations": {
+      "fr": "Tu es le genre de personne qui met les autres à l’aise sans en faire trop."
+    },
+    "audioKey": "036"
+  },
+  {
+    "id": 37,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Kadang gue nggak sadar waktu kalau lagi ngobrol sama lo.",
+    "translations": {
+      "fr": "Parfois je ne vois même pas le temps passer quand je parle avec toi."
+    },
+    "audioKey": "037"
+  },
+  {
+    "id": 38,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Lo sering gini ke semua orang, atau cuma lagi baik aja sama gue?",
+    "translations": {
+      "fr": "Tu es comme ça avec tout le monde, ou tu es juste gentil avec moi ?"
+    },
+    "audioKey": "038"
+  },
+  {
+    "id": 39,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Gue suka sih cara lo ngomong, santai tapi nggak ngebosenin.",
+    "translations": {
+      "fr": "J’aime bien ta façon de parler, détendue mais jamais ennuyeuse."
+    },
+    "audioKey": "039"
+  },
+  {
+    "id": 40,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Kalau ada waktu lagi, gue nggak keberatan ngobrol kayak gini lagi.",
+    "translations": {
+      "fr": "Si tu as encore un peu de temps un jour, ça ne me dérangerait pas de refaire ça."
+    },
+    "audioKey": "040"
+  },
+  {
+    "id": 41,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Gue nggak bilang apa-apa, tapi lo lumayan bikin penasaran sih.",
+    "translations": {
+      "fr": "Je ne dis rien, mais tu éveilles quand même bien ma curiosité."
+    },
+    "audioKey": "041"
+  },
+  {
+    "id": 42,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Kayaknya lo sadar deh kalau lo menarik.",
+    "translations": {
+      "fr": "Je crois que tu sais déjà que tu es attirant."
+    },
+    "audioKey": "042"
+  },
+  {
+    "id": 43,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Gue nggak tau ini cuma vibes doang atau emang ada chemistry.",
+    "translations": {
+      "fr": "Je ne sais pas si c’est juste une vibe ou s’il y a vraiment une alchimie."
+    },
+    "audioKey": "043"
+  },
+  {
+    "id": 44,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Jujur ya, first impression gue ke lo bagus banget.",
+    "translations": {
+      "fr": "Honnêtement, ma première impression de toi était vraiment très bonne."
+    },
+    "audioKey": "044"
+  },
+  {
+    "id": 45,
+    "theme": "flirt",
+    "level": "advanced",
+    "indo": "Gue suka orang yang bisa flirting tipis-tipis tapi tetep classy.",
+    "translations": {
+      "fr": "J’aime les gens qui savent flirter subtilement tout en restant classe."
+    },
+    "audioKey": "045"
+  },
+  {
+    "id": 46,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Dia tadi flirting apa emang dari sananya gombal ke semua orang?",
+    "translations": {
+      "fr": "Tout à l’heure il flirtait vraiment, ou il est juste lourdingue avec tout le monde ?"
+    },
+    "audioKey": "046"
+  },
+  {
+    "id": 47,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Kalau orang baru kenal terus udah sok deket, itu agak red flag sih.",
+    "translations": {
+      "fr": "Quand quelqu’un vient à peine de te rencontrer et agit déjà comme s’il te connaissait, c’est assez red flag."
+    },
+    "audioKey": "047"
+  },
+  {
+    "id": 48,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Gue kurang suka kalau orang langsung nyentuh atau terlalu akrab.",
+    "translations": {
+      "fr": "Je n’aime pas trop quand les gens te touchent directement ou deviennent trop familiers."
+    },
+    "audioKey": "048"
+  },
+  {
+    "id": 49,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Kalau lo bercandanya udah bikin nggak nyaman, itu bukan lucu lagi.",
+    "translations": {
+      "fr": "Si tes blagues mettent mal à l’aise, ce n’est plus drôle du tout."
+    },
+    "audioKey": "049"
+  },
+  {
+    "id": 50,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Dia kayak modus banget, tapi dibungkus seolah-olah perhatian.",
+    "translations": {
+      "fr": "Il a vraiment l’air d’avoir une arrière-pensée, mais emballée comme de l’attention."
+    },
+    "audioKey": "050"
+  },
+  {
+    "id": 51,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Orang yang terlalu maksa buat nemenin kadang justru bikin ilfeel.",
+    "translations": {
+      "fr": "Les gens qui insistent trop pour t’accompagner deviennent vite repoussoirs."
+    },
+    "audioKey": "051"
+  },
+  {
+    "id": 52,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Kalau gue bilang nggak, ya berarti nggak, nggak usah diputer-puter lagi.",
+    "translations": {
+      "fr": "Quand je dis non, ça veut dire non, pas besoin de tourner autour."
+    },
+    "audioKey": "052"
+  },
+  {
+    "id": 53,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Jangan ngira senyum itu berarti gue ngasih lampu hijau.",
+    "translations": {
+      "fr": "Ne crois pas qu’un sourire veut dire que je te donne le feu vert."
+    },
+    "audioKey": "053"
+  },
+  {
+    "id": 54,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Dia tuh bukan pede, tapi lebih ke kelewat PD.",
+    "translations": {
+      "fr": "Ce n’est pas de la confiance en soi, c’est juste être beaucoup trop sûr de soi."
+    },
+    "audioKey": "054"
+  },
+  {
+    "id": 55,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Gombal tipis masih lucu, tapi kalau maksa jadinya norak.",
+    "translations": {
+      "fr": "Un peu de drague légère, ça passe, mais si ça force ça devient ringard."
+    },
+    "audioKey": "055"
+  },
+  {
+    "id": 56,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Kalau orang ngomongin badan atau fisik gue terus, itu ganggu sih.",
+    "translations": {
+      "fr": "Quand quelqu’un commente sans arrêt mon corps ou mon physique, c’est dérangeant."
+    },
+    "audioKey": "056"
+  },
+  {
+    "id": 57,
+    "theme": "creepy",
+    "level": "advanced",
+    "indo": "Beda ya antara charming sama creepy, tipis tapi kerasa banget.",
+    "translations": {
+      "fr": "Il y a une vraie différence entre charmant et creepy, subtile mais très nette."
+    },
+    "audioKey": "057"
+  },
+  {
+    "id": 58,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Menurut lo dia beneran suka, atau cuma lagi cari perhatian aja?",
+    "translations": {
+      "fr": "Tu crois qu’il t’aime vraiment bien, ou il cherche juste de l’attention ?"
+    },
+    "audioKey": "058"
+  },
+  {
+    "id": 59,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Gue nggak yakin dia serius, soalnya omongannya manis tapi polanya aneh.",
+    "translations": {
+      "fr": "Je ne suis pas sûre qu’il soit sérieux, son discours est doux mais son comportement est étrange."
+    },
+    "audioKey": "059"
+  },
+  {
+    "id": 60,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Dia tuh tipe yang bikin penasaran, tapi gue belum tentu percaya.",
+    "translations": {
+      "fr": "C’est le genre qui intrigue, mais je ne lui ferais pas forcément confiance."
+    },
+    "audioKey": "060"
+  },
+  {
+    "id": 61,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Lo liat nggak cara dia ngeliatin tadi? Nggak subtle sama sekali.",
+    "translations": {
+      "fr": "Tu as vu comment il regardait tout à l’heure ? Pas subtil du tout."
+    },
+    "audioKey": "061"
+  },
+  {
+    "id": 62,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Kadang cowok yang keliatan santai justru yang paling banyak akalnya.",
+    "translations": {
+      "fr": "Parfois les gars qui ont l’air les plus tranquilles sont justement les plus calculateurs."
+    },
+    "audioKey": "062"
+  },
+  {
+    "id": 63,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Gue bisa bedain kok mana yang tulus sama mana yang cuma modus.",
+    "translations": {
+      "fr": "Je sais faire la différence entre quelqu’un de sincère et quelqu’un qui a juste une idée derrière la tête."
+    },
+    "audioKey": "063"
+  },
+  {
+    "id": 64,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Dia keliatannya manis, tapi gue curiga dia ngomong gitu ke semua cewek.",
+    "translations": {
+      "fr": "Il a l’air mignon, mais je soupçonne qu’il dit ça à toutes les filles."
+    },
+    "audioKey": "064"
+  },
+  {
+    "id": 65,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Kalau lo suka sama orang, mending jujur dikit daripada main kode terus.",
+    "translations": {
+      "fr": "Si tu aimes quelqu’un, mieux vaut être un peu honnête plutôt que d’envoyer des signaux flous sans arrêt."
+    },
+    "audioKey": "065"
+  },
+  {
+    "id": 66,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Yang penting tuh bukan berani ngomong, tapi ngerti consent dan situasi.",
+    "translations": {
+      "fr": "Le plus important, ce n’est pas d’oser parler, c’est de comprendre le consentement et la situation."
+    },
+    "audioKey": "066"
+  },
+  {
+    "id": 67,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Buat gue, orang yang bisa bikin aman itu jauh lebih menarik.",
+    "translations": {
+      "fr": "Pour moi, quelqu’un qui te fait te sentir en sécurité est bien plus attirant."
+    },
+    "audioKey": "067"
+  },
+  {
+    "id": 68,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Kalau cuma buat have fun sih oke, tapi kalau buat serius gue mikir dua kali.",
+    "translations": {
+      "fr": "Pour s’amuser pourquoi pas, mais pour quelque chose de sérieux j’y réfléchirais à deux fois."
+    },
+    "audioKey": "068"
+  },
+  {
+    "id": 69,
+    "theme": "gossip",
+    "level": "advanced",
+    "indo": "Kadang chemistry itu ada, tapi timing-nya aja yang nggak pas.",
+    "translations": {
+      "fr": "Parfois l’alchimie existe, c’est juste le timing qui ne colle pas."
+    },
+    "audioKey": "069"
+  }
+]

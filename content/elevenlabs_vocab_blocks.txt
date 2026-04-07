@@ -1,0 +1,167 @@
+=== VOCAB BLOCK 1 ===
+[001] aku
+
+[002] gue
+
+[004] kamu
+
+[005] lo
+
+[026] sekarang
+
+[027] nanti
+
+[028] ntar
+
+[029] bentar
+
+[031] tadi
+
+[035] lusa
+
+[043] sering
+
+[048] belum
+
+[049] udah
+
+[051] aja
+
+[053] dong
+
+[055] sih
+
+[057] kan
+
+[062] gini
+
+[063] gitu
+
+[064] kayak
+
+
+=== VOCAB BLOCK 2 ===
+[069] juga
+
+[070] banget
+
+[076] mau
+
+[077] pengen
+
+[078] bisa
+
+[079] harus
+
+[080] boleh
+
+[083] ngomong
+
+[084] ngobrol
+
+[085] denger
+
+[087] ngerti
+
+[089] tau
+
+[090] nanya
+
+[092] dateng
+
+[094] pulang
+
+[095] nyampe
+
+[097] cari
+
+[101] suka
+
+[102] naksir
+
+[105] flirting
+
+
+=== VOCAB BLOCK 3 ===
+[106] gombal
+
+[107] modus
+
+[108] maksa
+
+[110] nemenin
+
+[111] ngajak
+
+[112] nolak
+
+[117] jaga
+
+[126] capek
+
+[127] bete
+
+[128] kesel
+
+[130] seneng
+
+[136] nyaman
+
+[138] aneh
+
+[139] lucu
+
+[140] asik
+
+[144] creepy
+
+[145] ilfeel
+
+[146] baper
+
+[147] PD
+
+[148] santai
+
+
+=== VOCAB BLOCK 4 ===
+[149] ribet
+
+[153] vila
+
+[155] pantai
+
+[157] warung
+
+[163] motor
+
+[169] hujan
+
+[171] rame
+
+[172] sepi
+
+[176] makan
+
+[177] minum
+
+[180] pesen
+
+[183] enak
+
+[184] murah
+
+[185] mahal
+
+[191] pedes
+
+[196] nongkrong
+
+[202] ganteng
+
+[203] cantik
+
+[214] consent
+
+[215] batas
+

@@ -1,0 +1,12 @@
+DuoSlangO voice clone scripts
+
+1) Utilisateur (lire en indonésien, 3 fois avec intonations différentes)
+Bapak pergi ke pasar pagi-pagi membeli kopi, gula, cabai, kecap, dan jeruk.
+Kucing kecil mengejar cicak di dinding dekat jendela kaca.
+Sekarang saya mencoba berbicara santai supaya suara saya terdengar jelas dan natural.
+
+2) Voix indonésienne homme / femme (prompt à montrer sur téléphone)
+Tolong bicara sekitar 10 sampai 20 cm dari mikrofon.
+Silakan perkenalkan diri kamu: sebutkan nama kamu, dari mana kamu berasal, dan apa pekerjaan kamu.
+Kalau kamu mau, kamu juga bisa cerita sedikit tentang keluarga kamu, apakah kamu punya anak, dan seperti apa kehidupan di desa atau tempat kamu tinggal.
+Bicara santai selama sekitar 20 sampai 30 detik seperti sedang ngobrol biasa.
